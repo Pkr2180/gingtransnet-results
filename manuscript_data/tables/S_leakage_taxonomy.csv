@@ -1,0 +1,6 @@
+Route,Affected,Percent,Closed by
+Augmented copies of training images inside validation,99/378,26.2%,Splitting grouped by source image
+Augmented copies of training images inside test,83/378,22.0%,Splitting grouped by source image
+Validation rows reused as test rows,197/575,34.3%,Four mutually disjoint partitions
+Conformal quantile fitted and scored on the same rows,all calibration rows,100%,Separate calibration partition
+Earlier external set overlapping the training corpora,61/93,65.6%,Independence gate; set withdrawn

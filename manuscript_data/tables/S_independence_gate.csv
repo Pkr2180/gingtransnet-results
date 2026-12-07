@@ -1,0 +1,7 @@
+Check,Result
+dHash duplicates (<= 6 of 64 bits),7
+dHash near-duplicates (7-12 bits),385
+Median nearest-neighbour Hamming distance,13
+Pixel-level duplicates (correlation >= 0.90),0
+Maximum correlation to nearest training image,0.721
+"Maximum correlation, random image pairs (n=400)",0.478

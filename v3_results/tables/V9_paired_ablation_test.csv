@@ -1,0 +1,4 @@
+Comparison,Delta QWK (paired),P(delta <= 0),Conclusion
+CORAL ordinal head  vs  softmax baseline,"+0.0885 (+0.0732, +0.1030)",0.0000,favours CORAL
+CORAL ordinal head  vs  no contrastive,"+0.1644 (+0.1498, +0.1786)",0.0000,favours CORAL
+CORAL ordinal head  vs  no spectral tokeniser,"+0.0104 (-0.0031, +0.0236)",0.0650,no difference

@@ -1,0 +1,12 @@
+Measure,Value
+MGI 0,0.872 (95% CI 0.843–0.898)
+MGI 1,0.765 (95% CI 0.745–0.784)
+MGI 2,0.667 (95% CI 0.650–0.683)
+MGI 3,0.640 (95% CI 0.624–0.656)
+MGI 4,0.808 (95% CI 0.791–0.825)
+Macro AUC,0.751
+QWK,0.507 (95% CI 0.481–0.530)
+MCC,0.233
+Exact accuracy,0.464
+Within one grade,92.0%
+Ordinal MAE,0.618

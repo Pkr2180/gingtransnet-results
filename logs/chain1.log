@@ -1,0 +1,21 @@
+wrote GingTransNet_BMC_Oral_Health_Manuscript.docx and Additional_file_1_Supplementary.docx
+  Background       903 words
+  Methods         1510 words
+  Results          934 words
+  Discussion      1258 words
+  Conclusions      121 words
+  TOTAL           4726 words (target 4500)
+  10 figures, 8 tables, 46 references, 18 supplementary figures, 12 supplementary tables
+Traceback (most recent call last):
+  File "D:\pending work\perio bone losss -image\periogingtransnet\revise_bmc_manuscript.py", line 450, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\pending work\perio bone losss -image\periogingtransnet\revise_bmc_manuscript.py", line 446, in main
+    (OUT/'revision_qa'/'text_changes.json').write_text(json.dumps(changed,indent=1,ensure_ascii=False),encoding='utf-8')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\pending work\\perio bone losss -image\\periogingtransnet\\manuscript_bmc\\revision_qa\\text_changes.json'

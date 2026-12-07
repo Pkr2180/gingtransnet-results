@@ -1,0 +1,18 @@
+Setting,Study 1 (folder labels),Study 2 (examiner MGI)
+Input,"224x224 RGB, patch 16x16; tooth crop = box x 1.35 (Study 2)",same
+Spectral descriptor,32-d per patch: hue cos/sin moments over 8 arcs + 8-bin S and V histograms,same
+Trunk,"4 cycles of axial attention, diagonal state-space block (state 16), Transformer layer (8 heads, feed-forward 4x768, dropout 0.1)",same
+Embedding width,768,768
+Ordinal head,"CORAL, K-1 decreasing thresholds, gap initialised softplus(2.0)","CORAL, K = 5"
+Contrastive branch,"momentum 0.999, queue 1024, projection 256, temperature 0.07, loss weight 0.2",same
+Risk head,"soft-label BCE (alpha 0.3, teacher 0.6), weight 0.3",same
+Optimiser,"AdamW, lr 0.0002, weight decay 0.01 (none on bias/norm/thresholds)","AdamW, lr 0.0002"
+Schedule,"cosine annealing to 1e-6, bfloat16 autocast, gradient clip 1.0",same
+Batch size,16,32
+Maximum epochs,100,40
+Validation interval / patience,every 5 epochs / 8 rounds,every 2 epochs / 6 rounds
+Checkpoint selection,lowest inner-validation loss,lowest inner-validation loss
+Augmentation,"random resized crop scale (0.7, 1.0), brightness/contrast 0.2, hue/sat/value 10/20/10, horizontal flip","shift/scale/rotate (0.05, 0.1, 10), brightness/contrast 0.2, hue/sat/value 10/20/10, horizontal flip"
+Cross-validation,stratified group 5-fold; inner 5-fold group split into fit/validation/calibration,same
+Grouping unit,source image (Roboflow augmentation copies merged),source image; images correlating >= 0.90 merged
+Seed / hardware,42 / A100-80GB,42 / A100-40GB

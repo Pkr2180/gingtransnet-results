@@ -1,0 +1,23 @@
+wrote GingTransNet_BMC_Oral_Health_Manuscript.docx and Additional_file_1_Supplementary.docx
+  Background       903 words
+  Methods         1510 words
+  Results          934 words
+  Discussion      1258 words
+  Conclusions      121 words
+  TOTAL           4726 words (target 4500)
+  10 figures, 8 tables, 46 references, 18 supplementary figures, 12 supplementary tables
+{
+  "main_words": 4733,
+  "section_words": {
+    "Background": 903,
+    "Methods": 1408,
+    "Results": 990,
+    "Discussion": 1311,
+    "Conclusions": 121
+  },
+  "revised_paragraphs": 34,
+  "supp_figures": 18,
+  "supp_tables": 12
+}
+Final copy edits applied to current file.
+v4 content applied to GingTransNet_BMC_Oral_Health_Manuscript.docx | 62 numbers logged

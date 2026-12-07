@@ -1,0 +1,4 @@
+Corpus,Identifier,Unit,N,Label source,Grades,Licence
+A,final-year-project-gifyj/dental-diseases-classification v1,image,"2,520",Roboflow folder name,"G0 2,161; G1 359; G2 0",CC BY 4.0
+B,dental-z05ko/gum-diseases v10,image,197,Roboflow multiclass label,G0 47; G1 114; G2 36,CC BY 4.0
+H,Mendeley Data doi:10.17632/3253gj88rr.1,tooth,"10,149 teeth / 846 images","Modified Gingival Index, three periodontists","MGI 0 193; MGI 1 1,346; MGI 2 2,974; MGI 3 3,840; MGI 4 1,796",CC BY 4.0

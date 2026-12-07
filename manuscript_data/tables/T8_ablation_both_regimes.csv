@@ -1,0 +1,9 @@
+Study,Arm,Macro AUC,QWK,MCC,"Full minus arm, paired dQWK"
+Study 1 folder labels,Full model (CORAL ordinal head),0.857,0.465 (95% CI 0.408–0.517),0.372,reference
+Study 1 folder labels,Softmax head,0.884,0.540 (95% CI 0.488–0.591),0.532,-0.075 (95% CI -0.127 to -0.026)
+Study 1 folder labels,Without contrastive branch,0.728,0.010 (95% CI -0.001–0.026),0.043,+0.455 (95% CI +0.399 to +0.507)
+Study 1 folder labels,Without HSV tokeniser,0.849,0.451 (95% CI 0.393–0.507),0.387,+0.014 (95% CI -0.038 to +0.063)
+Study 2 examiner MGI,Full model (CORAL ordinal head),0.751,0.507 (95% CI 0.481–0.530),0.233,reference
+Study 2 examiner MGI,Softmax head,0.726,0.418 (95% CI 0.390–0.446),0.199,+0.088 (95% CI +0.067 to +0.111)
+Study 2 examiner MGI,Without contrastive branch,0.694,0.342 (95% CI 0.316–0.365),0.147,+0.164 (95% CI +0.144 to +0.184)
+Study 2 examiner MGI,Without HSV tokeniser,0.749,0.496 (95% CI 0.471–0.519),0.228,+0.010 (95% CI -0.007 to +0.028)

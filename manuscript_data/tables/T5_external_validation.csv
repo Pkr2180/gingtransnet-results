@@ -1,0 +1,6 @@
+Measure,Value
+Images evaluated,846
+"Severity AUC, MGI 1-2 vs MGI 3-4 (n 108 vs 738)",0.535 (95% CI 0.480–0.589)
+"Spearman rho, P(severe) vs worst-tooth MGI",0.055 (p = 0.11)
+"Spearman rho, P(severe) vs mean MGI",0.037 (p = 0.28)
+Images called inflamed at P > 0.5 (all truly inflamed),3.8%

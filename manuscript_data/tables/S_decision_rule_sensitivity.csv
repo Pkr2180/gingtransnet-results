@@ -1,0 +1,9 @@
+Study,Arm,QWK argmax (primary),QWK CORAL threshold rule
+Study 1,Full model (CORAL ordinal head),0.465,0.476
+Study 1,Softmax head,0.540,0.546
+Study 1,Without contrastive branch,0.010,0.024
+Study 1,Without HSV tokeniser,0.451,0.479
+Study 2,Full model (CORAL ordinal head),0.507,0.496
+Study 2,Softmax head,0.418,0.416
+Study 2,Without contrastive branch,0.342,0.314
+Study 2,Without HSV tokeniser,0.496,0.482

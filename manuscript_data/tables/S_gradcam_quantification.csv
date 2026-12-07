@@ -1,0 +1,10 @@
+Model,Example,True worst MGI,Attribution inside MGI>=2 teeth,Attribution outside,Top-patch share of raw map
+Study 1 (whole image),00016.jpg,1,n/a,0.717,0.7%
+Study 1 (whole image),00009.jpg,2,0.599,0.597,0.8%
+Study 1 (whole image),00001.jpg,3,0.632,0.636,0.8%
+Study 1 (whole image),00005.jpg,4,0.645,0.645,0.9%
+Study 2 (tooth crop),00010_0,0,n/a,n/a,51.8%
+Study 2 (tooth crop),00001_0,1,n/a,n/a,46.1%
+Study 2 (tooth crop),00001_1,2,n/a,n/a,40.2%
+Study 2 (tooth crop),00001_6,3,n/a,n/a,31.4%
+Study 2 (tooth crop),00005_8,4,n/a,n/a,53.4%

@@ -33,7 +33,7 @@ for a in ("gt_full", "dino_ordinal", "dino_softmax", "convnext"):
     check(f"{a}: recomputed mean QWK {np.mean(q):.3f} equals metrics.json {M['summary'][a]['qwk'][0]:.3f}",
           abs(np.mean(q) - M["summary"][a]["qwk"][0]) < 1e-9)
     check(f"{a}: mean QWK {np.mean(q):.3f} printed in manuscript", f"{np.mean(q):.3f}" in text)
-check("Table 9 caption present", "Table 9." in text)
+check("baseline table caption present", "Tooth-level MGI grading by the hybrid transformer and baselines" in text)
 check("section 'Baseline models and repeated seeds' present", "Baseline models and repeated seeds" in text)
 check("section 'Comparison with baseline models' present", "Comparison with baseline models" in text)
 check("no 'Additional file 1' claim for baseline results",

@@ -19,7 +19,7 @@ for kind,key in [('Figure','supp_figures'),('Table','supp_tables')]:
     assert cited==expected,(kind,cited)
     assert captions==expected,(kind,captions)
     print(kind, 'all',len(expected),'items cited in narrative order with matching captions')
-assert len(s.tables)==12
+assert len(s.tables)==len(m['supp_tables'])==14
 for doc,name in [(a,'main'),(s,'supplement')]:
     for t in doc.tables:
         assert t.rows[0]._tr.xpath('./w:trPr/w:tblHeader')
@@ -27,10 +27,12 @@ for doc,name in [(a,'main'),(s,'supplement')]:
 # Numerical table values must survive unchanged. Supplement tables were reordered.
 old=Document(root/'revision_backup/GingTransNet_BMC_Oral_Health_Manuscript.docx')
 numeric=re.compile(r'(?<![A-Za-z])[-−+]?\d+(?:\.\d+)?')
-for i,(ot,nt) in enumerate(zip(old.tables,a.tables)):
+kept_old=[t for k,t in enumerate(old.tables) if k not in (1,6)]  # Tables 2 and 7 moved to Additional file 1
+assert len(kept_old)==6 and len(a.tables)==7  # Table 7 (baselines) is new in v4
+for i,(ot,nt) in enumerate(zip(kept_old,a.tables)):
     for j,(orr,nrr) in enumerate(zip(ot.rows,nt.rows)):
         for k,(oc,nc) in enumerate(zip(orr.cells,nrr.cells)):
-            if i in (1,7) and (j==0 or k==0 or (i==1 and j==1)): continue
+            if i==5 and (j==0 or k==0): continue
             assert numeric.findall(oc.text)==numeric.findall(nc.text),(i,j,k,oc.text,nc.text)
 print('Main numerical table cells preserved')
 out=root/'revision_qa'

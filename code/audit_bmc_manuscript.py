@@ -37,9 +37,10 @@ SUPP = MS / "Additional_file_1_Supplementary.docx"
 MANIFEST = MS / "build_manifest.json"
 NUMS = json.loads((ROOT / "manuscript_data/numbers.json").read_text(encoding="utf-8"))
 
+# Condensed for BMC Medical Imaging by condense_for_bmc.py (detail moved to Additional file 1).
 # 4500 words was the pre-v4 target; the v4 baseline/seed section adds about 550 words
 # (Methods, Results, Table 9 lead-in, Discussion, Limitations, abstract). BMC Medical Imaging sets no hard cap.
-WORD_TARGET, WORD_TOL = 5600, 0.05   # v4 also adds claim corrections and an interpretation paragraph (~300 words)
+WORD_TARGET, WORD_TOL = 4650, 0.05   # v4 also adds claim corrections and an interpretation paragraph (~300 words)
 BANNED = ["delve", "crucial", "pivotal", "landscape", "tapestry", "underscore", "leverag",
           "comprehensive", "meticulous", "intricate", "noteworthy", "notably", "realm",
           "harness", "paramount", "groundbreaking", "seamless", "showcase", "foster",

@@ -12,3 +12,7 @@ Results only. This repository contains no manuscript files and no source code.
 Data: Hanoi gingivitis image dataset, Mendeley Data doi:10.17632/3253gj88rr.1 (CC BY 4.0), and two Roboflow Universe collections cited in the paper. The images themselves are not included.
 
 Headline (five seeds, tooth-level QWK): hybrid transformer 0.470, frozen DINOv2 ordinal probe 0.485, fine-tuned ConvNeXt-Tiny 0.577. The architecture is not credited with the result; see AUDIT.md.
+
+## Code
+
+`code/` holds the training, evaluation, bootstrap, figure and audit scripts (Python 3.10 containers with PyTorch 2.3.1 on NVIDIA A100 for training; analysis scripts also run locally). `gingtransnet_v4.py` is the tooth-level baseline and repeated-seed run, `gingtransnet_v2.py`/`v3.py` the whole-image analyses, `external_*.py` the independent external test, `analyse_v4.py` the paired bootstrap, and `audit_*.py`/`verify_*.py`/`test_*.py` the checks against the result files. Roboflow downloads need your own `ROBOFLOW_API_KEY`; none is stored here. Manuscript-building scripts are not included. No licence has been chosen yet.

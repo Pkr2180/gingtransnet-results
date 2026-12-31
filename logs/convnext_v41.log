@@ -2,8 +2,8 @@ Note that running a local entrypoint in detached mode only keeps the last trigge
 ✓ Initialized. View run at 
 https://modal.com/apps/saveetha/main/ap-VSAs41BfnZkKs4YdBqCprl
 ✓ Created objects.
-├── 🔨 Created mount D:\pending work\perio bone losss 
-│   -image\periogingtransnet\gingtransnet_v4.py
+├── 🔨 Created mount 
+│   gingtransnet_v4.py
 ├── 🔨 Created mount PythonPackage:gingtransnet_v3
 ├── 🔨 Created mount PythonPackage:gingtransnet_v2
 ├── 🔨 Created function dino_features.
